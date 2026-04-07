@@ -15028,4 +15028,4 @@ third-party-runtimes = ["daytona", "e2b-code-interpreter", "modal", "runloop-api
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12,<3.14"
-content-hash = "6dbb05ba42a9431f4ea342689ad40cedd6fa43262b276dd63ad8b8a3da01633b"
+content-hash = "710558726c1e9727572b9799661f07969be0eab887e0b37126949304798dea26"
